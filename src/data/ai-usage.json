@@ -1,9 +1,9 @@
 {
   "windowDays": 30,
-  "sessions": 95,
-  "inputTokens": 23137198,
-  "cacheReadTokens": 264806572,
-  "outputTokens": 3203842,
-  "totalTokens": 291147612,
-  "updatedAt": "2026-12-04"
+  "sessions": 115,
+  "inputTokens": 32795787,
+  "cacheReadTokens": 326478385,
+  "outputTokens": 3761834,
+  "totalTokens": 363036006,
+  "updatedAt": "2026-12-08"
 }
